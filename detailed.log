@@ -1,0 +1,2 @@
+2026-02-17 15:51:55 | task4 | ERROR | Всё сломалось | file=logging_homework.py
+2026-02-17 15:51:55 | task4 | INFO | Но это сообщение тоже будет в файле | file=logging_homework.py

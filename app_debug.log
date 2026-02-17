@@ -1,0 +1,4 @@
+[DEBUG] root: root debug (в файл)
+[ERROR] root: root error (в консоль и файл)
+[INFO] data_loader: data_loader info (в файл)
+[INFO] data_loader: data_loader info (в файл)
